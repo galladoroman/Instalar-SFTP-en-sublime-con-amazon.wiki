@@ -35,7 +35,7 @@ Creamos un nuevo proyecto arrastrando la carpeta del mismo hasta SBT, seguidamen
 
 La configuración (archivo **sftp-config.json**) debe quedar de la siguiente forma:  
     "upload_on_save": true,  
-    "host": "nuestraip",  
+    "host": "gallardoroman.bitnamiapp.com",  
     "user": "username",  
     "password": "password",  
     "remote_path": "/var/www/html/nuestraweeb",  
