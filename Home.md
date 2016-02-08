@@ -36,9 +36,9 @@ Creamos un nuevo proyecto arrastrando la carpeta del mismo hasta SBT, seguidamen
 La configuración (archivo **sftp-config.json**) debe quedar de la siguiente forma:  
     "upload_on_save": true,  
     "host": "gallardoroman.bitnamiapp.com",  
-    "user": "username",  
+    "user": "bitnami",  
     "password": "password",  
-    "remote_path": "/var/www/html/nuestraweeb",  
+    "remote_path": "/opt/bitnami/apps/processwire/htdocs/site/templates",  
     ...
 
 #Creamos una carpeta llamada IFCT0509
