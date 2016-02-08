@@ -37,9 +37,10 @@ La configuración (archivo **sftp-config.json**) debe quedar de la siguiente for
     "upload_on_save": true,  
     "host": "gallardoroman.bitnamiapp.com",  
     "user": "bitnami",  
-    "password": "password",  
+    //"password": "password",  
     "remote_path": "/opt/bitnami/apps/processwire/htdocs/site/templates", 
     "ssh_key_file": "C:/Users/Tame/Desktop/AWS/bitnami-hosting.ppk", 
+Nos vamos a la carpeta que hemos creado "Tallerdeper" y le damos botón derecho y SFTP-Download Folder
     ...
 
 #Creamos una carpeta llamada IFCT0509
